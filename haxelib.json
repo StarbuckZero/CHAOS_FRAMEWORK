@@ -1,11 +1,29 @@
 {
-	"name": "chaos-framework",
-	"url": "https://github.com/StarbuckZero/CHAOS_FRAMEWORK",
-    "license": "MIT",
-	"tags": [ "chaos", "2d","ui", "sound", "drawing" ,"openfl", "js", "ios", "android", "web", "cpp" ],
-	"description": "UI and multimedia framework",
-	"version": "2.0.3",
-	"releasenote": "Updated InputField to match base class",
-	"contributors": [ "starbuckzero"],
-	"dependencies": {"openfl":""}
+  "name": "chaos-framework",
+  "url": "https://github.com/StarbuckZero/CHAOS_FRAMEWORK",
+  "license": "MIT",
+  "tags": [
+    "chaos",
+    "2d",
+    "ui",
+    "sound",
+    "drawing",
+    "openfl",
+    "js",
+    "ios",
+    "android",
+    "web",
+    "cpp"
+  ],
+  "description": "UI and multimedia framework",
+  "version": "2.0.4",
+  "releasenote": "Adds tile transforms and scaling, updates Stripes, and declares Actuate and Lime dependencies.",
+  "contributors": [
+    "starbuckzero"
+  ],
+  "dependencies": {
+    "openfl": "",
+    "lime": "",
+    "actuate": ""
+  }
 }
